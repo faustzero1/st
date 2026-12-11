@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Liberation Mono:size=12:antialias=true:autohint=true";
+static char *font = "JetBrains Mono:size=12:antialias=true:autohint=true";
 static int borderpx = 2;
 
 /*
@@ -117,7 +117,7 @@ static const char *colorname[] = {
 	"#ff0011", /* 256 cursor */
 	"#555555", /* 257 rev cursor */
 	"#d0d0d0", /* 258 fg */
-	"#0b0b0c", /* 259 bg */
+	"#000000", /* 259 bg */
 };
 
 /*
