@@ -96,28 +96,28 @@ unsigned int tabspaces = 8;
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal */
-	"#1a1a1c", /* 0 black   */
+	"#141312", /* 0 black   */
 	"#ff0011", /* 1 red  — FZ accent */
-	"#7a9a6a", /* 2 green   */
+	"#8ca47e", /* 2 green   */
 	"#c8a86a", /* 3 yellow  */
 	"#6a8aa8", /* 4 blue    */
 	"#9a7a9a", /* 5 magenta */
 	"#6a9a9a", /* 6 cyan    */
-	"#b8b8b8", /* 7 white   */
+	"#a09c95", /* 7 white   */
 	/* 8 bright */
-	"#66666c", /* 8  dim/comment */
+	"#6b6761", /* 8  dim/comment */
 	"#ff4d5a", /* 9  */
 	"#9ac08a", /* 10 */
 	"#e0c48a", /* 11 */
 	"#8aaccc", /* 12 */
 	"#bc9abc", /* 13 */
 	"#8ac0c0", /* 14 */
-	"#e8e8e8", /* 15 */
+	"#e8e6e1", /* 15 */
 	[255] = 0,
 	"#ff0011", /* 256 cursor */
 	"#555555", /* 257 rev cursor */
-	"#d0d0d0", /* 258 fg */
-	"#000000", /* 259 bg */
+	"#e8e6e1", /* 258 fg */
+	"#0a0a0a", /* 259 bg */
 };
 
 /*
