@@ -2,6 +2,28 @@ st - simple terminal
 --------------------
 st is a simple terminal emulator for X which sucks less.
 
+This is a build by @faustzero1 (https://faustzero.one): upstream st 0.9.3
+(up to commit fdaadd5) with the FaustZero.One look.
+
+Changes from upstream
+---------------------
+Look (config.h):
+- near-black background (#0a0a0a), warm grey text (#e8e6e1)
+- one red accent (#ff0011): ANSI red and the cursor
+- muted 16-colour palette, the greys match https://faustzero.one
+- JetBrains Mono, size 12
+
+Build:
+- config.h is tracked, config.def.h stays as upstream ships it
+
+Not changed: the key bindings and all of the C code. No patches.
+
+For the full history: git log --author=faustzero
+
+
+Runtime dependencies
+--------------------
+- JetBrains Mono
 
 Requirements
 ------------
