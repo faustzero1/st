@@ -5,6 +5,7 @@ st is a simple terminal emulator for X which sucks less.
 This is a build by @faustzero1 (https://faustzero.one): upstream st 0.9.3
 (up to commit fdaadd5) with the FaustZero.One look.
 
+
 Changes from upstream
 ---------------------
 Look (config.h):
@@ -24,6 +25,7 @@ For the full history: git log --author=faustzero
 Runtime dependencies
 --------------------
 - JetBrains Mono
+
 
 Requirements
 ------------
